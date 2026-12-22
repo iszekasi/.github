@@ -1,10 +1,14 @@
 # İş Zekası Topluluğu – Kuruluş Manifestosu
 
-**Sürüm:** 0.1 – kuruluş taslağı · 22 Aralık 2026
+**Sürüm:** 0.2 – kuruluş taslağı · 22 Aralık 2026
 
 ## Amacımız
 
 Bilgi, veri, bilim ve teknolojinin yalnızca belirli kurumların değil, toplumun tamamının gelişimine hizmet etmesi gerektiğine inanıyoruz. Türkiye'de veri temelli düşünme ve karar alma kültürünün gelişmesini desteklemek için bir araya geliyoruz.
+
+Türkiye'deki işletmelerin, özellikle KOBİ'lerin, veri, yapay zeka ve açık kaynak teknolojilerine erişimde dünyanın diğer ülkelerindeki rakipleriyle eşit fırsatlara sahip olmasını amaçlıyoruz. Bir işletmenin büyüklüğü veya bulunduğu ülke, bilgiye, teknolojiye ve uzmanlığa erişimin önünde engel olmamalıdır.
+
+İşletmelerin veriye dayalı kararlar almasını, kaynaklarını verimli kullanmasını, süreçlerini iyileştirmesini, yenilik geliştirmesini ve sürdürülebilir biçimde büyümesini destekliyoruz. Bilginin ve teknolojinin demokratikleşmesi yoluyla Türkiye'nin küresel rekabet gücüne ve ekonomik gelişimine katkıda bulunmayı hedefliyoruz.
 
 İş zekasını yalnızca raporlama yazılımları olarak değil; verinin anlamlandırılması, kararların niteliğinin yükseltilmesi, kaynakların verimli kullanılması ve yapay zekanın insan yararına uygulanması olarak ele alıyoruz.
 
